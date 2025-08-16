@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users - IT Asset Management</title>
+  <!-- Local Bootstrap CSS -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-4">
+  <a class="navbar-brand" href="dashboard.html">
+    <img src="images/logo.png" alt="Logo" width="40"> Dashboard
+  </a>
+  <button class="btn btn-outline-light ms-auto" id="logoutBtn">Logout</button>
+</nav>
+
+<div class="container mt-4">
+  <h3>User Management</h3>
+
+  <!-- Add User Button -->
+  <div class="mb-3">
+    <button class="btn btn-gradient" id="addUserBtn">Add New User</button>
+  </div>
+
+  <!-- User Table -->
+  <div class="table-responsive">
+    <table class="table table-hover table-striped shadow-sm rounded">
+      <thead class="table-dark">
+        <tr>
+          <th>Username</th>
+          <th>Full Name</th>
+          <th>Email</th>
+          <th>Role</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="userTable">
+        <!-- JS will populate rows -->
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- Local Bootstrap JS -->
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+<!-- Load JS in correct order -->
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/users.js"></script>
+
+</body>
+</html>
